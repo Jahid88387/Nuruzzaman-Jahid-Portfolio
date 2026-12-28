@@ -1,25 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#071426">
-  <meta name="description" content="Nuruzzaman Jahid — Computer Science & Engineering student and aspiring cybersecurity professional.">
-  <title>Nuruzzaman Jahid | Cybersecurity Portfolio</title>
+  <meta name="description"
+    content="Nuruzzaman Jahid — Computer Science & Engineering student and aspiring cybersecurity professional.">
+  <title>Nuruzzaman Jahid | Portfolio</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#home"><span class="brand-mark">NJ</span><span>Nuruzzaman Jahid</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+        aria-expanded="false"><span></span><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#goals">Career Goals</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#goals">Career
+          Goals</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
       </div>
     </nav>
   </header>
@@ -42,25 +50,35 @@
         <div class="portrait-frame">
           <div class="portrait-ring"></div>
           <img src="images.jpg" alt="Portrait of Nuruzzaman Jahid" class="portrait" id="profilePhoto">
-          <div class="portrait-label"><span class="label-icon">⌘</span><span><b>Future-focused</b><small>Cybersecurity enthusiast</small></span></div>
+          <div class="portrait-label"><span class="label-icon">⌘</span><span><b>Future-focused</b><small>Cybersecurity
+                enthusiast</small></span></div>
         </div>
-        <div class="floating-card card-code"><span class="code-dot"></span> <span>secure_by_design<span class="code-blue">();</span></span></div>
+        <div class="floating-card card-code"><span class="code-dot"></span> <span>secure_by_design<span
+              class="code-blue">();</span></span></div>
         <div class="floating-card card-shield"><span>◈</span><small>THINK<br>SECURE</small></div>
       </div>
-      <a class="scroll-cue" href="#about"><span class="scroll-line"></span><span class="scroll-text">SCROLL TO EXPLORE</span><span class="scroll-line"></span></a>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span><span class="scroll-text">SCROLL TO
+          EXPLORE</span><span class="scroll-line"></span></a>
     </section>
 
     <section class="section container" id="about">
-      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>A little about <span>me.</span></h2></div>
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span>
+        <h2>A little about <span>me.</span></h2>
+      </div>
       <div class="about-grid">
         <div class="about-main">
           <p class="lead" id="aboutText"></p>
-          <div class="quote-card"><span class="quote-mark">“</span><p id="motto"></p></div>
+          <div class="quote-card"><span class="quote-mark">“</span>
+            <p id="motto"></p>
+          </div>
         </div>
         <div class="about-facts">
-          <div class="fact"><span class="fact-label">CURRENT STUDY</span><b>10th Trimester</b><small>United International University</small></div>
-          <div class="fact"><span class="fact-label">CURRENT CGPA</span><b class="fact-number">3.63<span>/4.00</span></b><small>B.Sc. in CSE</small></div>
-          <div class="fact"><span class="fact-label">FOCUS AREA</span><b>Cybersecurity</b><small>Ethical hacking & security</small></div>
+          <div class="fact"><span class="fact-label">CURRENT STUDY</span><b>10th Trimester</b><small>United
+              International University</small></div>
+          <div class="fact"><span class="fact-label">CURRENT CGPA</span><b
+              class="fact-number">3.63<span>/4.00</span></b><small>B.Sc. in CSE</small></div>
+          <div class="fact"><span class="fact-label">FOCUS AREA</span><b>Cybersecurity</b><small>Ethical hacking &
+              security</small></div>
         </div>
       </div>
       <div class="interest-row" id="interestTags"></div>
@@ -68,43 +86,84 @@
 
     <section class="section section-alt" id="education">
       <div class="container">
-        <div class="section-heading"><span class="section-index">02 / EDUCATION</span><h2>My learning <span>journey.</span></h2></div>
+        <div class="section-heading"><span class="section-index">02 / EDUCATION</span>
+          <h2>My learning <span>journey.</span></h2>
+        </div>
         <div class="education-list" id="educationList"></div>
       </div>
     </section>
 
     <section class="section container" id="skills">
-      <div class="section-heading"><span class="section-index">03 / SKILLS</span><h2>Tools of my <span>trade.</span></h2></div>
-      <p class="section-intro">A growing technical foundation built through academic learning, practice, and curiosity.</p>
-      <div class="skills-grid">
-        <article class="skill-panel"><div class="panel-icon">⌘</div><h3>Programming Languages</h3><div id="programmingSkills" class="skill-list"></div></article>
-        <article class="skill-panel"><div class="panel-icon">⌁</div><h3>Web & Development</h3><div id="developmentSkills" class="tag-list"></div></article>
-        <article class="skill-panel"><div class="panel-icon">◈</div><h3>Core Competencies</h3><div id="coreSkills" class="tag-list"></div></article>
+      <div class="section-heading"><span class="section-index">03 / SKILLS</span>
+        <h2>Tools of my <span>trade.</span></h2>
       </div>
-      <div class="language-strip"><div><span class="section-index">LANGUAGES</span><h3>Communication</h3></div><div id="languageList" class="language-list"></div></div>
+      <p class="section-intro">A growing technical foundation built through academic learning, practice, and curiosity.
+      </p>
+      <div class="skills-grid">
+        <article class="skill-panel">
+          <div class="panel-icon">⌘</div>
+          <h3>Programming Languages</h3>
+          <div id="programmingSkills" class="skill-list"></div>
+        </article>
+        <article class="skill-panel">
+          <div class="panel-icon">⌁</div>
+          <h3>Web & Development</h3>
+          <div id="developmentSkills" class="tag-list"></div>
+        </article>
+        <article class="skill-panel">
+          <div class="panel-icon">◈</div>
+          <h3>Core Competencies</h3>
+          <div id="coreSkills" class="tag-list"></div>
+        </article>
+      </div>
+      <div class="language-strip">
+        <div><span class="section-index">LANGUAGES</span>
+          <h3>Communication</h3>
+        </div>
+        <div id="languageList" class="language-list"></div>
+      </div>
     </section>
 
     <section class="section section-alt" id="goals">
       <div class="container goals-layout">
-        <div><span class="section-index">04 / CAREER DIRECTION</span><h2>Building toward a <span>safer digital world.</span></h2></div>
-        <div class="goals-content"><p id="careerObjective"></p><div class="goal-tags" id="goalTags"></div></div>
+        <div><span class="section-index">04 / CAREER DIRECTION</span>
+          <h2>Building toward a <span>safer digital world.</span></h2>
+        </div>
+        <div class="goals-content">
+          <p id="careerObjective"></p>
+          <div class="goal-tags" id="goalTags"></div>
+        </div>
       </div>
     </section>
 
     <section class="section container personal-section">
-      <div class="personal-card"><div><span class="section-index">BEYOND THE SCREEN</span><h2>Curiosity keeps me <span>moving.</span></h2><p>When I'm away from technology and study, I enjoy travelling and discovering new places.</p></div><div class="travel-icon">✈</div></div>
+      <div class="personal-card">
+        <div><span class="section-index">BEYOND THE SCREEN</span>
+          <h2>Curiosity keeps me <span>moving.</span></h2>
+          <p>When I'm away from technology and study, I enjoy travelling and discovering new places.</p>
+        </div>
+        <div class="travel-icon">✈</div>
+      </div>
     </section>
 
     <section class="section contact-section" id="contact">
       <div class="container">
-        <div class="section-heading"><span class="section-index">05 / CONTACT</span><h2>Let's start a <span>conversation.</span></h2></div>
+        <div class="section-heading"><span class="section-index">05 / CONTACT</span>
+          <h2>Let's start a <span>conversation.</span></h2>
+        </div>
         <p class="section-intro">Have an opportunity, idea, or simply want to connect? Feel free to reach out.</p>
         <div class="contact-grid">
-          <a class="contact-card" id="emailLink"><span class="contact-symbol">@</span><small>EMAIL</small><b id="emailText"></b><span class="contact-arrow">↗</span></a>
-          <a class="contact-card" id="phoneLink"><span class="contact-symbol">✆</span><small>PHONE</small><b id="phoneText"></b><span class="contact-arrow">↗</span></a>
-          <div class="contact-card social-card"><span class="contact-symbol">◎</span><small>SOCIAL PROFILES</small><div id="contactSocials"></div></div>
+          <a class="contact-card" id="emailLink"><span class="contact-symbol">@</span><small>EMAIL</small><b
+              id="emailText"></b><span class="contact-arrow">↗</span></a>
+          <a class="contact-card" id="phoneLink"><span class="contact-symbol">✆</span><small>PHONE</small><b
+              id="phoneText"></b><span class="contact-arrow">↗</span></a>
+          <div class="contact-card social-card"><span class="contact-symbol">◎</span><small>SOCIAL PROFILES</small>
+            <div id="contactSocials"></div>
+          </div>
         </div>
-        <div class="footer-bottom"><a class="brand" href="#home"><span class="brand-mark">NJ</span><span>Nuruzzaman Jahid</span></a><span class="footer-copyright">© <span id="year"></span> Nuruzzaman Jahid</span><span class="footer-spacer" aria-hidden="true"></span></div>
+        <div class="footer-bottom"><a class="brand" href="#home"><span class="brand-mark">NJ</span><span>Nuruzzaman
+              Jahid</span></a><span class="footer-copyright">© <span id="year"></span> Nuruzzaman Jahid</span><span
+            class="footer-spacer" aria-hidden="true"></span></div>
       </div>
     </section>
   </main>
@@ -112,20 +171,43 @@
   <!-- Dedicated traditional CV layout: shown only when printing/downloading as PDF. -->
   <section id="printResume" class="print-resume" aria-label="Printable CV">
     <header class="print-header">
-      <div class="print-header-copy"><div class="print-name">Nuruzzaman Jahid</div><div class="print-title">Computer Science &amp; Engineering Student | Aspiring Cybersecurity Professional</div><div class="print-contact" id="printContact"></div></div>
+      <div class="print-header-copy">
+        <div class="print-name">Nuruzzaman Jahid</div>
+        <div class="print-title">Computer Science &amp; Engineering Student | Aspiring Cybersecurity Professional</div>
+        <div class="print-contact" id="printContact"></div>
+      </div>
       <img src="images.jpg" alt="Nuruzzaman Jahid" class="print-photo">
     </header>
     <div class="print-body">
-      <section class="print-section"><h2>Career Objective</h2><p id="printObjective"></p></section>
-      <section class="print-section"><h2>Educational Qualifications</h2><div id="printEducation"></div></section>
-      <section class="print-section"><h2>Technical Skills</h2><div id="printSkills"></div></section>
-      <section class="print-section"><h2>Personal Information</h2><div id="printPersonal" class="print-personal-grid"></div></section>
-      <section class="print-section"><h2>Languages</h2><p id="printLanguages"></p></section>
-      <section class="print-section"><h2>Professional &amp; Social Links</h2><div id="printSocials" class="print-links"></div></section>
+      <section class="print-section">
+        <h2>Career Objective</h2>
+        <p id="printObjective"></p>
+      </section>
+      <section class="print-section">
+        <h2>Educational Qualifications</h2>
+        <div id="printEducation"></div>
+      </section>
+      <section class="print-section">
+        <h2>Technical Skills</h2>
+        <div id="printSkills"></div>
+      </section>
+      <section class="print-section">
+        <h2>Personal Information</h2>
+        <div id="printPersonal" class="print-personal-grid"></div>
+      </section>
+      <section class="print-section">
+        <h2>Languages</h2>
+        <p id="printLanguages"></p>
+      </section>
+      <section class="print-section">
+        <h2>Professional &amp; Social Links</h2>
+        <div id="printSocials" class="print-links"></div>
+      </section>
     </div>
     <footer class="print-footer">Nuruzzaman Jahid · Curriculum Vitae</footer>
   </section>
   <div class="toast" id="toast" role="status">Preparing your CV…</div>
   <script src="script.js"></script>
 </body>
+
 </html>
