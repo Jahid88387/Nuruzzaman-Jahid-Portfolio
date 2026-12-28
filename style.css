@@ -90,3 +90,42 @@
   .footer-bottom .brand,.footer-copyright{justify-self:center}
   .footer-spacer{display:none}
 }
+/* Mobile screen size fix */
+@media (max-width: 650px) {
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    .container {
+        width: calc(100% - 34px);
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hero h1 {
+        font-size: clamp(42px, 11vw, 53px);
+        letter-spacing: -3px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
