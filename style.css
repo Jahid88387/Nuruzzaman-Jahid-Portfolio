@@ -91,7 +91,7 @@
   .footer-spacer{display:none}
 }
 /* Mobile screen size fix */
-@media (max-width: 650px) {
+@media (max-width: 650px) ,(max-device-width:650px) {
 
     html, body {
         width: 100%;
